@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" width="900" height="383">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF4FA"/>
+      <stop offset="50%" stop-color="#F7FAFD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#006ABC"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+    <filter id="softShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+    <!-- Funnel icon -->
+    <symbol id="funnel" viewBox="0 0 24 24">
+      <path d="M4 5h16a1 1 0 0 1 .8 1.6L13.5 14v6.5a1 1 0 0 1-1.46.9l-2.6-1.4A1 1 0 0 1 8.9 19V14L3.2 6.6A1 1 0 0 1 4 5z" fill="currentColor"/>
+    </symbol>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="383" fill="url(#bg)"/>
+
+  <!-- Decorative dots pattern (top-right area) -->
+  <g opacity="0.06">
+    <circle cx="780" cy="40" r="3" fill="#0078D4"/><circle cx="800" cy="55" r="2" fill="#0078D4"/>
+    <circle cx="820" cy="35" r="4" fill="#0078D4"/><circle cx="850" cy="50" r="2.5" fill="#0078D4"/>
+    <circle cx="770" cy="70" r="2" fill="#0078D4"/><circle cx="830" cy="75" r="3" fill="#0078D4"/>
+    <circle cx="865" cy="80" r="2" fill="#0078D4"/><circle cx="785" cy="95" r="2.5" fill="#0078D4"/>
+  </g>
+
+  <!-- Left content -->
+  <g transform="translate(64, 0)">
+    <!-- Badge / tag -->
+    <rect x="0" y="108" width="168" height="28" rx="14" fill="#E8F0FB"/>
+    <text x="84" y="127" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" font-weight="600" fill="#0078D4" text-anchor="middle">Power BI 自定义视觉对象</text>
+
+    <!-- Main title -->
+    <text x="0" y="180" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="58" font-weight="700" fill="#1A1A2E" letter-spacing="-0.5">筛选器</text>
+
+    <!-- Subtitle line 1 -->
+    <text x="0" y="224" font-family="'Segoe UI',system-ui,sans-serif" font-size="21" font-weight="500" fill="#44444F">一个按钮，聚合所有切片器</text>
+
+    <!-- Subtitle line 2 (features) -->
+    <text x="0" y="258" font-family="'Segoe UI',system-ui,sans-serif" font-size="15" fill="#88889A">日期范围 · 单选下拉 · 多选下拉 · 级联筛选</text>
+
+    <!-- Divider accent bar -->
+    <rect x="0" y="278" width="56" height="4" rx="2" fill="#0078D4"/>
+
+    <!-- Author credit -->
+    <text x="0" y="310" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#B0B0BC">@不止BI · Damon</text>
+  </g>
+
+  <!-- Right side: visual mockup illustration -->
+  <g transform="translate(500, 62)" filter="url(#shadow)">
+    <!-- Dialog card -->
+    <rect x="0" y="18" width="340" height="260" rx="10" fill="#FFFFFF" stroke="#EDEBE9" stroke-width="1"/>
+
+    <!-- Dialog titlebar -->
+    <rect x="0" y="18" width="340" height="42" rx="10" fill="#FBFBFA"/>
+    <line x1="0" y1="59" x2="340" y2="59" stroke="#EDEBE9" stroke-width="1"/>
+    <use href="#funnel" x="18" y="29" width="18" height="18" style="color:#0078D4"/>
+    <text x="44" y="43" font-family="'Segoe UI',system-ui,sans-serif" font-size="15" font-weight="600" fill="#323130">筛选器</text>
+    <text x="320" y="41" font-family="sans-serif" font-size="16" fill="#88889A" text-anchor="middle">✕</text>
+
+    <!-- Date slicer card -->
+    <rect x="16" y="72" width="308" height="118" rx="6" fill="#FFF" stroke="#EDEBE9" stroke-width="1"/>
+    <text x="28" y="94" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" font-weight="600" fill="#323130">订单日期</text>
+    <rect x="252" y="82" width="36" height="17" rx="9" fill="#EAF4FB"/>
+    <text x="270" y="93" font-family="'Segoe UI',system-ui,sans-serif" font-size="10" font-weight="600" fill="#0078D4" text-anchor="middle">日期</text>
+
+    <!-- Date inputs -->
+    <rect x="26" y="104" width="116" height="26" rx="4" fill="#FFF" stroke="#C8C6C4" stroke-width="1"/>
+    <text x="34" y="122" font-family="'Segoe UI',system-ui,sans-serif" font-size="11" fill="#333">2026-01-01</text>
+    <text x="150" y="121" font-family="'Segoe UI',system-ui,sans-serif" font-size="11" fill="#88889A">至</text>
+    <rect x="166" y="104" width="116" height="26" rx="4" fill="#FFF" stroke="#C8C6C4" stroke-width="1"/>
+    <text x="174" y="122" font-family="'Segoe UI',system-ui,sans-serif" font-size="11" fill="#333">2026-08-02</text>
+
+    <!-- Slider track -->
+    <rect x="34" y="146" width="272" height="4" rx="2" fill="#E1DFDD"/>
+    <!-- Slider fill -->
+    <rect x="34" y="146" width="170" height="4" rx="2" fill="#0078D4"/>
+    <!-- Slider handles -->
+    <circle cx="61" cy="148" r="7" fill="#FFF" stroke="#0078D4" stroke-width="2"/>
+    <circle cx="204" cy="148" r="7" fill="#FFF" stroke="#0078D4" stroke-width="2"/>
+
+    <!-- Quick pick buttons -->
+    <g transform="translate(26, 164)" font-family="'Segoe UI',system-ui,sans-serif" font-size="11" fill="#323130">
+      <rect width="38" height="22" rx="11" fill="#F3F2F1" stroke="#D2D0CE" stroke-width="0.5"/><text x="19" y="15" text-anchor="middle">本月</text>
+      <g transform="translate(44,0)"><rect width="48" height="22" rx="11" fill="#F3F2F1" stroke="#D2D0CE" stroke-width="0.5"/><text x="24" y="15" text-anchor="middle">本季度</text></g>
+      <g transform="translate(98,0)"><rect width="38" height="22" rx="11" fill="#F3F2F1" stroke="#D2D0CE" stroke-width="0.5"/><text x="19" y="15" text-anchor="middle">本年</text></g>
+      <g transform="translate(142,0)"><rect width="48" height="22" rx="11" fill="#F3F2F1" stroke="#D2D0CE" stroke-width="0.5"/><text x="24" y="15" text-anchor="middle">近 7 天</text></g>
+      <g transform="translate(196,0)"><rect width="54" height="22" rx="11" fill="#F3F2F1" stroke="#D2D0CE" stroke-width="0.5"/><text x="27" y="15" text-anchor="middle">近 30 天</text></g>
+    </g>
+
+    <!-- Single-select dropdown card -->
+    <rect x="16" y="198" width="148" height="68" rx="6" fill="#FFF" stroke="#EDEBE9" stroke-width="1"/>
+    <text x="28" y="218" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="600" fill="#323130">产品类别</text>
+    <rect x="230" y="208" width="32" height="16" rx="8" fill="#EAF4FB"/>
+    <text x="246" y="219" font-family="'Segoe UI',system-ui,sans-serif" font-size="9" font-weight="600" fill="#0078D4" text-anchor="middle">单选</text>
+    <rect x="26" y="228" width="128" height="28" rx="4" fill="#F3F2F1" stroke="#C8C6C4" stroke-width="1"/>
+    <text x="36" y="247" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#333">家具</text>
+    <text x="144" y="245" font-family="sans-serif" font-size="10" fill="#88889A">▾</text>
+
+    <!-- Multi-select dropdown card -->
+    <rect x="176" y="198" width="148" height="68" rx="6" fill="#FFF" stroke="#EDEBE9" stroke-width="1"/>
+    <text x="188" y="218" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="600" fill="#323130">销售区域</text>
+    <rect x="280" y="208" width="32" height="16" rx="8" fill="#EAF4FB"/>
+    <text x="296" y="219" font-family="'Segoe UI',system-ui,sans-serif" font-size="9" font-weight="600" fill="#0078D4" text-anchor="middle">多选</text>
+    <rect x="186" y="228" width="128" height="28" rx="4" fill="#F3F2F1" stroke="#C8C6C4" stroke-width="1"/>
+    <text x="196" y="247" font-family="'Segoe UI',system-ui,sans-serif" font-size="12" fill="#333">3 已选</text>
+    <text x="304" y="245" font-family="sans-serif" font-size="10" fill="#88889A">▾</text>
+
+    <!-- Footer buttons -->
+    <rect x="176" y="278" width="76" height="28" rx="4" fill="#FFF" stroke="#C8C6C4" stroke-width="1"/>
+    <text x="214" y="297" font-family="'Segoe UI',system-ui,sans-serif" font-size="11" fill="#323130" text-anchor="middle">重置默认</text>
+    <rect x="260" y="278" width="64" height="28" rx="4" fill="#FFF" stroke="#C8C6C4" stroke-width="1"/>
+    <text x="292" y="297" font-family="'Segoe UI',system-ui,sans-serif" font-size="11" fill="#323130" text-anchor="middle">清除全部</text>
+    <rect x="264" y="278" width="60" height="28" rx="4" fill="url(#btnGrad)"/>
+    <text x="294" y="297" font-family="'Segoe UI',system-ui,sans-serif" font-size="11" fill="#FFF" text-anchor="middle">应用并关闭</text>
+  </g>
+
+  <!-- Floating launch button (top-left of dialog, overlapping) -->
+  <g transform="translate(456, 90)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="112" height="38" rx="6" fill="url(#btnGrad)"/>
+    <use href="#funnel" x="14" y="10" width="18" height="18" style="color:#FFF"/>
+    <text x="42" y="25" font-family="'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="500" fill="#FFF">筛选器</text>
+  </g>
+
+</svg>
