@@ -32,13 +32,12 @@
   </g>
 
   <g transform="translate(64, 0)">
-    <rect x="0" y="108" width="168" height="28" rx="14" fill="#E8F0FB"/>
-    <text x="84" y="127" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" font-weight="600" fill="#0078D4" text-anchor="middle">Power BI 自定义视觉对象</text>
-    <text x="0" y="180" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="58" font-weight="700" fill="#1A1A2E" letter-spacing="-0.5">筛选器</text>
-    <text x="0" y="224" font-family="'Segoe UI',system-ui,sans-serif" font-size="21" font-weight="500" fill="#44444F">一个按钮，聚合所有切片器</text>
-    <text x="0" y="258" font-family="'Segoe UI',system-ui,sans-serif" font-size="15" fill="#88889A">日期范围 · 数值范围 · 单选下拉 · 多选下拉</text>
-    <rect x="0" y="278" width="56" height="4" rx="2" fill="#0078D4"/>
-    <text x="0" y="310" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#B0B0BC">@不止BI · Damon</text>
+    <text x="2" y="122" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="44" font-weight="700" fill="#0078D4" letter-spacing="0.5">Power BI</text>
+    <text x="0" y="194" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="66" font-weight="700" fill="#1A1A2E" letter-spacing="-1">筛选器</text>
+    <text x="2" y="236" font-family="'Segoe UI',system-ui,sans-serif" font-size="20" font-weight="500" fill="#44444F">一个按钮，聚合所有切片器</text>
+    <text x="2" y="268" font-family="'Segoe UI',system-ui,sans-serif" font-size="14" fill="#88889A">日期范围 · 数值范围 · 单选下拉 · 多选下拉</text>
+    <rect x="2" y="286" width="56" height="4" rx="2" fill="#0078D4"/>
+    <text x="2" y="318" font-family="'Segoe UI',system-ui,sans-serif" font-size="13" fill="#B0B0BC">@不止BI · Damon</text>
   </g>
 
   <!-- Trigger button (left of panel, no overlap) -->
