@@ -1,0 +1,111 @@
+<svg width="900" height="383" viewBox="0 0 900 383" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="383" fill="#F8F9FA"/>
+<!-- Background Grid -->
+<path d="M0 191.5 H900 M450 0 V383" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="10 10"/>
+
+<defs>
+    <filter id="card-shadow" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+        <feOffset dx="0" dy="4" result="offsetblur"/>
+        <feComponentTransfer>
+            <feFuncA type="linear" slope="0.1"/>
+        </feComponentTransfer>
+        <feMerge>
+            <feMergeNode/>
+            <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+    </filter>
+</defs>
+
+<!-- Left: PBIP + VS Code Card (Instant Reload & VS Code Integration) -->
+<g filter="url(#card-shadow)" transform="rotate(-5, 150, 191)">
+    <rect x="90" y="100" width="160" height="180" rx="12" fill="white"/>
+    <!-- Code Header Bar -->
+    <rect x="90" y="100" width="160" height="30" rx="12" fill="#1E293B"/>
+    <rect x="90" y="118" width="160" height="12" fill="#1E293B"/>
+    <!-- Dots (HC palette: blue / purple / green) -->
+    <circle cx="108" cy="115" r="4" fill="#339AF0"/>
+    <circle cx="122" cy="115" r="4" fill="#9775FA"/>
+    <circle cx="136" cy="115" r="4" fill="#22C55E"/>
+    <!-- VS Code filename tab -->
+    <rect x="150" y="103" width="52" height="12" rx="3" fill="#339AF0"/>
+    <text x="176" y="113" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="bold" fill="white">model.bim</text>
+    <!-- Code Lines -->
+    <rect x="105" y="145" width="50" height="8" rx="4" fill="#339AF0"/>
+    <rect x="160" y="145" width="45" height="8" rx="4" fill="#94A3B8"/>
+    <rect x="115" y="163" width="70" height="8" rx="4" fill="#9775FA"/>
+    <rect x="190" y="163" width="25" height="8" rx="4" fill="#94A3B8"/>
+    <rect x="115" y="181" width="40" height="8" rx="4" fill="#22C55E"/>
+    <rect x="160" y="181" width="55" height="8" rx="4" fill="#94A3B8"/>
+    <rect x="115" y="199" width="80" height="8" rx="4" fill="#94A3B8"/>
+    <rect x="105" y="217" width="30" height="8" rx="4" fill="#339AF0"/>
+    <!-- Instant Reload lightning -->
+    <path d="M118 228 L112 240 L120 238 L115 252 L130 236 L122 238 Z" fill="#9775FA"/>
+    <!-- PBIP Badge -->
+    <rect x="148" y="240" width="52" height="24" rx="4" fill="#9775FA"/>
+    <text x="174" y="257" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="white">PBIP</text>
+    <!-- VS Code Badge -->
+    <rect x="105" y="240" width="37" height="24" rx="4" fill="#339AF0"/>
+    <text x="123" y="257" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9" font-weight="bold" fill="white">VS Code</text>
+</g>
+
+<!-- Right: Date Picker Slicer Card (Date Picker GA) -->
+<g filter="url(#card-shadow)" transform="rotate(5, 750, 191)">
+    <rect x="650" y="100" width="160" height="180" rx="12" fill="white"/>
+    <!-- Calendar Header -->
+    <rect x="660" y="110" width="140" height="52" rx="8" fill="#1E293B"/>
+    <text x="730" y="130" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold" fill="white">AUG 2026</text>
+    <!-- Weekday row -->
+    <rect x="665" y="136" width="14" height="6" rx="2" fill="#475569"/>
+    <rect x="683" y="136" width="14" height="6" rx="2" fill="#475569"/>
+    <rect x="701" y="136" width="14" height="6" rx="2" fill="#475569"/>
+    <rect x="719" y="136" width="14" height="6" rx="2" fill="#475569"/>
+    <rect x="737" y="136" width="14" height="6" rx="2" fill="#475569"/>
+    <rect x="755" y="136" width="14" height="6" rx="2" fill="#475569"/>
+    <rect x="773" y="136" width="14" height="6" rx="2" fill="#9775FA"/>
+    <!-- Date cells (selected range in blue) -->
+    <rect x="665" y="146" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="683" y="146" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="701" y="146" width="14" height="10" rx="2" fill="#339AF0" opacity="0.45"/>
+    <rect x="719" y="146" width="14" height="10" rx="2" fill="#339AF0" opacity="0.45"/>
+    <rect x="737" y="146" width="14" height="10" rx="2" fill="#339AF0"/>
+    <rect x="755" y="146" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="773" y="146" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="665" y="160" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="683" y="160" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="701" y="160" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="719" y="160" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="737" y="160" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="755" y="160" width="14" height="10" rx="2" fill="#E9ECEF"/>
+    <rect x="773" y="160" width="14" height="10" rx="2" fill="#22C55E"/>
+    <!-- Range slider -->
+    <rect x="660" y="180" width="140" height="4" rx="2" fill="#E9ECEF"/>
+    <rect x="690" y="180" width="52" height="4" rx="2" fill="#339AF0"/>
+    <circle cx="690" cy="182" r="7" fill="#339AF0" stroke="white" stroke-width="2"/>
+    <circle cx="742" cy="182" r="7" fill="#339AF0" stroke="white" stroke-width="2"/>
+    <!-- Quick buttons -->
+    <rect x="660" y="196" width="30" height="14" rx="4" fill="#9775FA" opacity="0.15"/>
+    <text x="675" y="207" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="bold" fill="#7048E8">7D</text>
+    <rect x="695" y="196" width="32" height="14" rx="4" fill="#339AF0" opacity="0.15"/>
+    <text x="711" y="207" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="bold" fill="#1864AB">30D</text>
+    <rect x="732" y="196" width="30" height="14" rx="4" fill="#22C55E" opacity="0.15"/>
+    <text x="747" y="207" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="bold" fill="#237A32">MTD</text>
+    <rect x="767" y="196" width="26" height="14" rx="4" fill="#E9ECEF"/>
+    <text x="780" y="207" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="8" font-weight="bold" fill="#495057">YTD</text>
+    <!-- GA Badge -->
+    <rect x="735" y="240" width="35" height="18" rx="4" fill="#339AF0"/>
+    <text x="752" y="253" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="bold" fill="white">GA</text>
+    <!-- Single date hint -->
+    <rect x="660" y="244" width="50" height="12" rx="4" fill="#F1F5F9"/>
+    <rect x="665" y="247" width="14" height="6" rx="2" fill="#94A3B8"/>
+    <rect x="683" y="247" width="22" height="6" rx="2" fill="#94A3B8"/>
+</g>
+
+<!-- Center Title -->
+<g filter="url(#card-shadow)">
+    <rect x="250" y="121" width="400" height="140" rx="20" fill="white"/>
+    <text x="450" y="170" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="20" fill="#339AF0" font-weight="bold" letter-spacing="2">AUGUST 2026 UPDATE</text>
+    <text x="450" y="220" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="36" fill="#212529" font-weight="900">Power BI 8月功能更新</text>
+</g>
+
+</svg>
