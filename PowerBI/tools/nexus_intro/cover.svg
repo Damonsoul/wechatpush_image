@@ -63,7 +63,7 @@
 
 <!-- Text Elements -->
 <text x="450" y="320" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="36" fill="#212529" font-weight="900" letter-spacing="2">NEXUS</text>
-<text x="450" y="355" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="16" fill="#868E96" font-weight="600" letter-spacing="3">本地优先的 Power BI 语义模型工作台</text>
+<text x="450" y="355" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="16" fill="#868E96" font-weight="600" letter-spacing="3">开源PowerBI外部AI辅助工具</text>
 
 <!-- Feature Badges (Floating) -->
 <g transform="translate(120, 130)">
@@ -83,7 +83,7 @@
 
 <g transform="translate(100, 250)">
     <rect x="0" y="0" width="112" height="32" rx="16" fill="white" filter="url(#card-shadow)"/>
-    <text x="56" y="21" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#16A34A" font-weight="bold">开源免费</text>
+    <text x="56" y="21" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#16A34A" font-weight="bold">非商业免费</text>
 </g>
 
 </svg>
